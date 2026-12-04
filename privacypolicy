@@ -44,8 +44,8 @@ The app is intended for people who meet Discord’s minimum age requirement and 
 8. Third-party services
 The app runs on Discord and may use Google Books and Open Library for book lookups. Those services operate independently and have their own privacy policies, terms, and data practices. This policy covers The Night Librarian, not information those providers collect directly through their services. Discord’s privacy practices are described in Discord’s Privacy Policy. 
 9. Changes to this policy
-The operator may update this policy as the app changes. The current version will be posted at [public policy URL]. The “Effective date” above will show when the latest version takes effect.
+The operator may update this policy as the app changes. The current version will be posted at https://github.com/brittwln-cloud/nightlibrarian/blob/main/privacypolicy. The “Effective date” above will show when the latest version takes effect.
 10. Contact
-For privacy questions or data requests, contact [privacy email or support server link].
+For privacy questions or data requests, contact https://discord.gg/cDPhDrftF
 
 Before publishing: Fill in the operator name, contact details, policy URL, hosting/database providers, and actual backup retention period. Discord requires a current, publicly available privacy-policy link that is easy to access from the app.
