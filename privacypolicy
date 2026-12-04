@@ -1,0 +1,51 @@
+The Night Librarian — Privacy Policy
+Effective date: 12/03/2026
+Operated by: The Night Librarian
+Privacy contact: https://discord.gg/hBmQNXV6X
+
+This Privacy Policy explains how The Night Librarian (“the app”) handles information when you use it on Discord. It covers the app’s book search, current-book, reading-progress, and completed-book features.
+1. Information the app handles
+Depending on the features used in a server, the app may handle:
+- Discord identifiers: User IDs and server IDs needed to associate club activity with the correct member and server. The app may also receive usernames or display names through Discord interactions.
+- Book-club information: Current and completed book titles, start dates, member reading progress, and ratings that users or server administrators enter.
+- Search information: Book titles or other search terms entered when someone asks the app to look up a book.
+- Basic operational information: Information needed to process commands, prevent abuse, troubleshoot errors, and keep the app running.
+The app is designed for book-club functions. Do not submit passwords, payment details, health information, or other sensitive personal information.
+2. Information from book services
+When a user searches for a book, the app may send the search term to Google Books or Open Library and receive book information such as titles, authors, descriptions, identifiers, and cover links. These services may receive technical information with the request, such as the app’s server network information.
+
+Google Books has its own terms and privacy practices. Google’s Books API terms require apps to tell users that content submitted through the API may be made publicly available on Google services. Open Library also publishes API usage guidance. 
+
+For more information, see Google’s Privacy Policy, Google Books API Terms, and Open Library’s API guidance.
+3. How information is used
+The app uses information to:
+- Respond to Discord commands and provide book-club features.
+- Display reading progress, current books, completed books, and ratings to the relevant server.
+- Search for and display book information.
+- Maintain, troubleshoot, and protect the app.
+- Respond to support requests or legal obligations.
+The app does not use Discord data for advertising, user profiling, or purposes unrelated to its stated features.
+4. Who can see information
+Book-club information may be displayed in response to commands in a Discord server. People who can view the channel or command response may be able to see that information. Server owners and administrators also control their server’s access and permissions.
+
+The app may share limited information with service providers that host or operate its database and systems, but only as needed to run the app. Hosting and database providers: [Name the providers before publishing.]
+
+The app does not sell personal information.
+5. Retention and deletion
+The app keeps information only while it is needed to provide its features, comply with legal obligations, or protect and maintain the service. You can request access to, correction of, or deletion of information associated with you by contacting [privacy contact] and including your Discord user ID and the server where you used the app.
+
+The operator will review and handle requests as promptly as practicable. Information may remain temporarily in backups or be retained when the law requires it. Backup deletion period: [Add the actual period, if backups are used.]
+
+Discord’s developer terms require app operators to provide an accessible way to request changes or deletion of Discord API data and to delete data when it is no longer needed or when deletion is requested, subject to legal requirements. 
+6. Security
+The operator uses reasonable safeguards designed to protect information handled by the app. No online service can guarantee complete security. If a security incident affects information handled by the app, the operator will take appropriate steps, including notices required by law or applicable platform terms.
+7. Children
+The app is intended for people who meet Discord’s minimum age requirement and any higher minimum age required where they live. The app is not intended for children below that age, and the operator does not knowingly seek to collect their information.
+8. Third-party services
+The app runs on Discord and may use Google Books and Open Library for book lookups. Those services operate independently and have their own privacy policies, terms, and data practices. This policy covers The Night Librarian, not information those providers collect directly through their services. Discord’s privacy practices are described in Discord’s Privacy Policy. 
+9. Changes to this policy
+The operator may update this policy as the app changes. The current version will be posted at [public policy URL]. The “Effective date” above will show when the latest version takes effect.
+10. Contact
+For privacy questions or data requests, contact [privacy email or support server link].
+
+Before publishing: Fill in the operator name, contact details, policy URL, hosting/database providers, and actual backup retention period. Discord requires a current, publicly available privacy-policy link that is easy to access from the app.
